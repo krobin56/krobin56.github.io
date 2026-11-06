@@ -1,3 +1,7 @@
+function checkDivision(number, divisor) {
+    return number % divisor === 0;
+}
+
 document.getElementById("name-form").addEventListener("submit", function (event) {
     event.preventDefault();
 
@@ -17,28 +21,26 @@ document.getElementById("name-form").addEventListener("submit", function (event)
     document.getElementById("greeting").textContent =
         "Welcome to More Like a Taco, " + fullName + "!";
 
-    const rules = [
-        { divisor: 3, word: "CRUNCH!" },
-        { divisor: 5, word: "TACO!" },
-        { divisor: 7, word: "BANG!" }
-    ];
+    const firstDivisor = 3;
+    const secondDivisor = 5;
 
     let output = "<ol>";
 
     for (let number = 1; number <= count; number++) {
-        const words = [];
+        let message = "Taco Time";
 
-        for (const rule of rules) {
-            if (number % rule.divisor === 0) {
-                words.push(rule.word);
-            }
+        if (
+            checkDivision(number, firstDivisor) &&
+            checkDivision(number, secondDivisor)
+        ) {
+            message = "CRUNCH! TACO!";
+        } else if (checkDivision(number, firstDivisor)) {
+            message = "CRUNCH!";
+        } else if (checkDivision(number, secondDivisor)) {
+            message = "TACO!";
         }
 
-        if (words.length === 0) {
-            words.push("Taco Time");
-        }
-
-        output += "<li>" + words.join(" ") + "</li>";
+        output += "<li>" + message + "</li>";
     }
 
     output += "</ol>";
