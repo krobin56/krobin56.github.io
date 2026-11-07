@@ -90,3 +90,38 @@ button:focus { outline: 2px solid navy; }
   nav ul.nav { display: flex; gap: 0.5rem; flex-wrap: wrap; } /* flex/flexbox */
   .site-header, .site-footer { text-align: center; }
 }
+
+
+.tagline {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.warm-gold {
+    background-color: #f4c56a;
+    padding: 5px;
+}
+
+.dark-red {
+    background-color: #7a2e1d;
+    color: #fff8e8;
+    padding: 5px;
+}
+
+.cream {
+    background-color: #fff3d6;
+    padding: 5px;
+}
+
+.light-cream {
+    background-color: #fff8e8;
+    padding: 5px;
+}
+
+.arial-example {
+    font-family: Arial, sans-serif;
+}
+
+.helvetica-example {
+    font-family: Helvetica, sans-serif;
+}
