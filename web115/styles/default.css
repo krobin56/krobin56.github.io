@@ -21,6 +21,14 @@ h3 {
     font-family: Georgia, serif;
 }
 
+h6 {
+    color: #7a2e1d;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    white-space: nowrap;
+    margin: 15px 0;
+}
+
 nav {
     margin: 15px 0;
 }
@@ -113,5 +121,9 @@ button {
     main,
     footer {
         padding: 15px;
+    }
+
+    h6 {
+        font-size: 1.25rem;
     }
 }
