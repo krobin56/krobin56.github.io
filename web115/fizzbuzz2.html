@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>K Rob's Chalupa | WEB115 | Fizz Buzz 2</title>
+    <title>K Rob's Kickin' Rito | WEB115 | Fizz Buzz 2</title>
 
     <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/profile.jpg">
 
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
@@ -14,7 +15,7 @@
 <body>
 
 <header>
-    <h1>K Rob's Chalupa | WEB115</h1>
+    <h1>K Rob's Kickin' Rito | WEB115</h1>
 
     <p><em>Built fresh, one page at a time.</em></p>
 
@@ -31,39 +32,50 @@
 <main>
     <h2>Fizz Buzz 2</h2>
 
+    <figure>
+        <img src="images/profile.jpg"
+             alt="Person standing beside a yellow coiled cable display">
+    </figure>
+
     <h3>More Like a Taco Fizz Buzz 2</h3>
 
     <h3 id="greeting">Welcome to More Like a Taco!</h3>
 
+    <!-- IDs are used so labels and JavaScript can connect to the form fields and output. -->
     <form id="name-form">
+
         <p>
-            <label for="first_name">First Name:</label>
-            <input type="text" id="first_name"
-                   placeholder="Enter your first name" required>
+            <label for="first-name">First Name:</label>
+            <input type="text" id="first-name"
+                   placeholder="First name" required>
+
+            <label for="middle-name">Middle Name:</label>
+            <input type="text" id="middle-name"
+                   placeholder="Middle name">
+
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name"
+                   placeholder="Last name" required>
         </p>
 
         <p>
-            <label for="middle_initial">Middle Initial:</label>
-            <input type="text" id="middle_initial"
-                   maxlength="1" placeholder="M">
+            <label for="start-number">Start Number:</label>
+            <input type="number" id="start-number"
+                   value="1" min="1" required>
         </p>
 
         <p>
-            <label for="last_name">Last Name:</label>
-            <input type="text" id="last_name"
-                   placeholder="Enter your last name" required>
-        </p>
-
-        <p>
-            <label for="count">How high would you like to count?</label>
-            <input type="number" id="count"
-                   min="1" value="140" required>
+            <label for="end-number">End Number:</label>
+            <input type="number" id="end-number"
+                   value="140" min="1" required>
         </p>
 
         <button type="submit">Run Fizz Buzz</button>
     </form>
 
     <h3>Results</h3>
+
+    <!-- This div is used as the JavaScript output container for the Fizz Buzz results. -->
     <div id="results"></div>
 </main>
 
