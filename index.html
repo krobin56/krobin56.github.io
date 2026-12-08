@@ -6,10 +6,12 @@
 
     <title>K Rob's Site | Home</title>
 
+    <link rel="icon" href="web115/images/profile.jpg">
+
     <style>
         body {
             background-color: #f5f5f5;
-            color: #222;
+            color: #222222;
             font-family: Arial, Helvetica, sans-serif;
             max-width: 900px;
             margin: 0 auto;
@@ -17,18 +19,51 @@
             line-height: 1.6;
         }
 
-        header,
-        footer {
+        header {
             background-color: #e8e8e8;
             padding: 20px;
+            text-align: center;
         }
 
         main {
             padding: 20px;
         }
 
+        footer {
+            background-color: #e8e8e8;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1,
+        h2 {
+            font-family: Georgia, serif;
+            color: #333333;
+        }
+
         a {
-            color: #005ea8;
+            color: #004b80;
+        }
+
+        a:visited {
+            color: #004b80;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            header,
+            main,
+            footer {
+                padding: 15px;
+            }
         }
     </style>
 
@@ -44,27 +79,32 @@
 <main>
     <h2>Home</h2>
 
+    <figure>
+        <img src="web115/images/profile.jpg"
+             alt="Person standing beside a yellow coiled cable display">
+    </figure>
+
     <p>
-        This is my personal home page. I use this site for web projects
-        and pages I create.
+        Welcome to my personal home page. I use this site for web projects
+        and pages I create while learning web development.
     </p>
 
     <p>
-        I am learning more about web development and building websites
-        using HTML, CSS, and JavaScript.
+        I am learning HTML, CSS, JavaScript, and other web development tools.
     </p>
 
     <p>
-        Visit my <a href="web115/">WEB115 course site</a> or learn more
-        on my <a href="web115/introduction.html">Introduction page</a>.
+        Visit my
+        <a href="web115/index.html">WEB115 course site</a>
+        or my
+        <a href="web115/introduction.html">Introduction page</a>.
     </p>
 </main>
 
 <footer>
     <p>
         <a href="https://github.com/krobin56" target="_blank" rel="noopener">GitHub</a> |
-        <a href="https://krobin56.github.io/" target="_blank" rel="noopener">GitHub.io</a> |
-        <a href="web115/" target="_blank">WEB115</a>
+        <a href="web115/index.html">WEB115</a>
     </p>
 </footer>
 
@@ -72,4 +112,3 @@
 
 </body>
 </html>
- 
