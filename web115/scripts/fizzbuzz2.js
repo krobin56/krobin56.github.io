@@ -5,15 +5,17 @@ function checkDivision(number, divisor) {
 document.getElementById("name-form").addEventListener("submit", function (event) {
     event.preventDefault();
 
-    const firstName = document.getElementById("first_name").value.trim();
-    const middleInitial = document.getElementById("middle_initial").value.trim();
-    const lastName = document.getElementById("last_name").value.trim();
-    const count = Number(document.getElementById("count").value);
+    const firstName = document.getElementById("first-name").value.trim();
+    const middleName = document.getElementById("middle-name").value.trim();
+    const lastName = document.getElementById("last-name").value.trim();
+
+    const startNumber = Number(document.getElementById("start-number").value);
+    const endNumber = Number(document.getElementById("end-number").value);
 
     let fullName = firstName;
 
-    if (middleInitial !== "") {
-        fullName += " " + middleInitial.toUpperCase() + ".";
+    if (middleName !== "") {
+        fullName += " " + middleName;
     }
 
     fullName += " " + lastName;
@@ -26,7 +28,7 @@ document.getElementById("name-form").addEventListener("submit", function (event)
 
     let output = "<ol>";
 
-    for (let number = 1; number <= count; number++) {
+    for (let number = startNumber; number <= endNumber; number++) {
         let message = "Taco Time";
 
         if (
@@ -40,7 +42,7 @@ document.getElementById("name-form").addEventListener("submit", function (event)
             message = "TACO!";
         }
 
-        output += "<li>" + message + "</li>";
+        output += "<li>" + number + ": " + message + "</li>";
     }
 
     output += "</ol>";
