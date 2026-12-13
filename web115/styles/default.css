@@ -123,3 +123,20 @@ button {
         padding: 15px;
     }
 }
+
+/* M10 site logo */
+header {
+    position: relative;
+}
+
+.header-logo-link {
+    position: absolute;
+    top: 25px;
+    left: 20px;
+}
+
+.header-logo {
+    display: block;
+    width: 80px;
+    height: auto;
+}
