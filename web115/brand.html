@@ -9,20 +9,37 @@
     <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" type="image/png" href="images/t6.png">
 
+    <style>
+        /* M10 logo: positioned inside the header without changing the heading layout. */
+        header {
+            position: relative;
+        }
+
+        header > a {
+            position: absolute;
+            top: 25px;
+            left: 20px;
+        }
+
+        header > a img {
+            display: block;
+            width: 80px;
+            height: auto;
+        }
+    </style>
+
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
 <header>
-    <a href="index.html"
-       style="float: left; margin: 5px 15px 5px 0;">
-        <img src="images/t5.png"
-             alt="More Like a Taco logo"
-             width="80">
-    </a>
-
     <h1>K Rob's Kickin' Rito | WEB115</h1>
+
+    <a href="index.html">
+        <img src="images/t5.png"
+             alt="More Like a Taco logo">
+    </a>
 
     <p><em>Built fresh, one page at a time.</em></p>
 
@@ -107,8 +124,21 @@
         <img src="images/t5.png"
              alt="More Like a Taco logo featuring the MLT brand"
              width="300">
+
         <figcaption>
             More Like a Taco logo used throughout the WEB115 site.
+        </figcaption>
+    </figure>
+
+    <h3>Favicon</h3>
+
+    <figure>
+        <img src="images/t6.png"
+             alt="MLT favicon for More Like a Taco"
+             width="100">
+
+        <figcaption>
+            Simplified MLT design used as the site's favicon.
         </figcaption>
     </figure>
 
