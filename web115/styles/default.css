@@ -1,62 +1,110 @@
+/* K Rob's Kickin' Rito | WEB115 */
+
 body {
-    background-color: #fff3d6;
-    color: #4a2c20;
+    background-color: #fff4d6;
+    color: #5a2418;
     font-family: Arial, Helvetica, sans-serif;
-    max-width: 1000px;
+    max-width: 1200px;
+    width: 90%;
     margin: 0 auto;
-    padding: 20px;
-    line-height: 1.6;
+    padding: 0;
+}
+
+header,
+main,
+footer {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
 }
 
 header {
-    background-color: #f4c56a;
+    position: relative;
+    text-align: center;
+    padding: 25px 20px;
+    background-color: #f4c75f;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    margin: 0 0 10px;
+}
+
+header > a img {
+    width: 90px;
+    height: auto;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+main {
+    padding: 25px 20px;
+    box-sizing: border-box;
+}
+
+footer {
     text-align: center;
     padding: 20px;
+    box-sizing: border-box;
 }
 
 h1,
 h2,
-h3 {
-    color: #7a2e1d;
+h3,
+h4,
+h5,
+h6 {
     font-family: Georgia, serif;
 }
 
 h6 {
-    color: #7a2e1d;
-    font-family: Georgia, serif;
-    font-size: 1.5rem;
-    white-space: nowrap;
-    margin: 15px 0;
-}
-
-nav {
-    margin: 15px 0;
-}
-
-nav a {
-    color: #7a2e1d;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-main {
-    background-color: #fff8e8;
-    padding: 20px;
-}
-
-footer {
-    background-color: #f4c56a;
+    font-size: 1.2rem;
     text-align: center;
-    padding: 20px;
-    border-top: 3px solid #7a2e1d;
+    white-space: nowrap;
+    margin: 10px 0;
+}
+
+figure {
+    margin: 20px auto;
+    text-align: center;
+}
+
+figure img {
+    display: block;
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+figcaption {
+    margin-top: 8px;
+    font-style: italic;
+    text-align: center;
+}
+
+ul,
+ol {
+    line-height: 1.6;
+}
+
+blockquote {
+    margin: 25px auto;
+    font-style: italic;
 }
 
 a {
     color: #7a2e1d;
+}
+
+a:visited {
+    color: #7a2e1d;
+}
+
+a:hover {
+    color: #b35422;
 }
 
 img {
@@ -64,79 +112,29 @@ img {
     height: auto;
 }
 
-figure {
-    margin: 20px 0;
+/* Keep tables readable on wider assignments. */
+table {
+    width: 100%;
+    border-collapse: collapse;
 }
 
-.tagline {
-    font-style: italic;
-}
-
-.warm-gold {
-    background-color: #f4c56a;
-    padding: 2px 5px;
-}
-
-.dark-red {
-    color: #7a2e1d;
-}
-
-.cream {
-    background-color: #fff3d6;
-    padding: 2px 5px;
-}
-
-.light-cream {
-    background-color: #fff8e8;
-    padding: 2px 5px;
-}
-
-.arial-example {
-    font-family: Arial, sans-serif;
-}
-
-.helvetica-example {
-    font-family: Helvetica, sans-serif;
-}
-
-form {
-    margin: 20px 0;
-}
-
-input,
-button {
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-button {
-    padding: 5px 10px;
-}
-
-@media (max-width: 600px) {
+/* Responsive layout for smaller screens. */
+@media (max-width: 700px) {
     body {
-        padding: 10px;
+        width: 95%;
     }
 
     header,
     main,
     footer {
-        padding: 15px;
+        width: 100%;
     }
-}
 
-/* M10 site logo */
-header {
-    position: relative;
-}
+    figure img {
+        max-width: 100%;
+    }
 
-.header-logo-link {
-    position: absolute;
-    top: 25px;
-    left: 20px;
-}
-
-.header-logo {
-    display: block;
-    width: 80px;
-    height: auto;
+    h6 {
+        white-space: normal;
+    }
 }
