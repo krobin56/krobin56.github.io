@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>K Rob's Kickin' Rito | WEB115 | Introduction Form</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" href="images/t6.png">
+
+    <style>
+        /* Introduction Form layout. */
+        form {
+            max-width: 850px;
+            margin: 20px auto;
+        }
+
+        fieldset {
+            margin-bottom: 20px;
+            padding: 20px;
+            border: 2px solid #7a2e1d;
+        }
+
+        legend {
+            font-family: Georgia, serif;
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin: 10px 6px 0 0;
+            padding: 9px 14px;
+            cursor: pointer;
+        }
+
+        /* These classes arrange the course controls and output. */
+        .course-row {
+            border: 1px solid #7a2e1d;
+            padding: 12px;
+            margin: 12px 0;
+        }
+
+        .button-row {
+            margin-top: 15px;
+        }
+
+        #introduction-output {
+            max-width: 850px;
+            margin: 30px auto;
+        }
+
+        #introduction-output img {
+            max-width: 500px;
+            width: 100%;
+            height: auto;
+        }
+
+        #code-output {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            border: 1px solid #7a2e1d;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 700px) {
+            form,
+            #introduction-output {
+                width: 95%;
+            }
+        }
+    </style>
+
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>K Rob's Kickin' Rito | WEB115</h1>
+
+    <a href="index.html">
+        <img src="images/t5.png" alt="More Like a Taco logo">
+    </a>
+
+    <p><em>Built fresh, one page at a time.</em></p>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="introduction.html">Introduction</a> |
+        <a href="contract.html">Contract</a> |
+        <a href="about.html">About</a> |
+        <a href="brand.html">Brand</a>
+    </nav>
+</header>
+
+<main>
+
+    <h2>Introduction Form</h2>
+
+    <p>
+        Edit the information below and submit the form to generate an updated
+        introduction.
+    </p>
+
+    <form id="introduction-form">
+
+        <fieldset>
+            <legend>Basic Information</legend>
+
+            <label for="first-name">First Name</label>
+            <input
+                type="text"
+                id="first-name"
+                name="first-name"
+                value="Kamoni"
+                required>
+
+            <label for="last-name">Last Name</label>
+            <input
+                type="text"
+                id="last-name"
+                name="last-name"
+                value="Robinson"
+                required>
+
+            <label for="display-name">Display Name</label>
+            <input
+                type="text"
+                id="display-name"
+                name="display-name"
+                value="K Rob"
+                required>
+
+            <label for="mascot">Mascot / Brand Name</label>
+            <input
+                type="text"
+                id="mascot"
+                name="mascot"
+                value="Kickin' Rito"
+                required>
+
+            <label for="caption">Image Caption</label>
+            <input
+                type="text"
+                id="caption"
+                name="caption"
+                value="K Rob | Kickin' Rito"
+                required>
+
+            <label for="image-url">Image URL</label>
+            <input
+                type="url"
+                id="image-url"
+                name="image-url"
+                value="https://krobin56.github.io/web115/images/t2.png"
+                required>
+
+            <label for="image-alt">Image Alt Text</label>
+            <input
+                type="text"
+                id="image-alt"
+                name="image-alt"
+                value="Illustrated person beside a yellow coiled cable display"
+                required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Background Information</legend>
+
+            <label for="personal-background">Personal Background</label>
+            <input
+                type="text"
+                id="personal-background"
+                name="personal-background"
+                value="Keeping this section private."
+                required>
+
+            <label for="professional-background">Professional Background</label>
+            <input
+                type="text"
+                id="professional-background"
+                name="professional-background"
+                value="I am a student."
+                required>
+
+            <label for="academic-background">Academic Background</label>
+            <input
+                type="text"
+                id="academic-background"
+                name="academic-background"
+                value="I am studying Information Technology."
+                required>
+
+            <label for="primary-computer">Primary Work Computer</label>
+            <input
+                type="text"
+                id="primary-computer"
+                name="primary-computer"
+                value="Windows computer"
+                required>
+
+            <label for="primary-location">Primary Work Location</label>
+            <input
+                type="text"
+                id="primary-location"
+                name="primary-location"
+                value="Home"
+                required>
+
+            <label for="alternate-computer">Alternate Computer</label>
+            <input
+                type="text"
+                id="alternate-computer"
+                name="alternate-computer"
+                value="None"
+                required>
+
+            <label for="interesting-item">Something Interesting About Me</label>
+            <input
+                type="text"
+                id="interesting-item"
+                name="interesting-item"
+                value="I enjoy learning new technology."
+                required>
+
+            <label for="quote">Favorite Quote</label>
+            <input
+                type="text"
+                id="quote"
+                name="quote"
+                value="Keep learning, one page at a time."
+                required>
+
+            <label for="quote-author">Quote Attribution</label>
+            <input
+                type="text"
+                id="quote-author"
+                name="quote-author"
+                value="K Rob"
+                required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Courses</legend>
+
+            <!-- Course rows can be added or removed with JavaScript. -->
+            <section id="course-list">
+
+                <section class="course-row">
+                    <label for="course-code-1">Course Code</label>
+                    <input
+                        type="text"
+                        id="course-code-1"
+                        class="course-code"
+                        value="WEB115"
+                        required>
+
+                    <label for="course-name-1">Course Name</label>
+                    <input
+                        type="text"
+                        id="course-name-1"
+                        class="course-name"
+                        value="Web Markup and Scripting"
+                        required>
+
+                    <label for="course-reason-1">Reason</label>
+                    <input
+                        type="text"
+                        id="course-reason-1"
+                        class="course-reason"
+                        value="Required for my program"
+                        required>
+                </section>
+
+            </section>
+
+            <button type="button" id="add-course">Add Course</button>
+            <button type="button" id="remove-course">Remove Course</button>
+        </fieldset>
+
+        <section class="button-row">
+            <button type="submit">Generate Introduction</button>
+            <button type="button" id="html-button">HTML</button>
+            <button type="button" id="json-button">JSON</button>
+            <button type="button" id="xml-button">XML</button>
+        </section>
+
+    </form>
+
+    <!-- JavaScript replaces this section with the generated introduction. -->
+    <section id="introduction-output">
+        <h3>Generated Introduction</h3>
+        <p>Your introduction will appear here after you submit the form.</p>
+    </section>
+
+    <!-- This pre element displays HTML, JSON, or XML when requested. -->
+    <pre id="code-output"></pre>
+
+</main>
+
+<footer>
+
+    <p>
+        Site designed by
+        <a href="krobcreativestudio.com/index.html">
+            K Rob Creative Studio
+        </a>
+    </p>
+
+    <p>
+        <a href="https://krobin56.github.io/"
+           target="_blank"
+           rel="noopener">GitHub.io</a>
+        |
+        <a href="https://github.com/krobin56"
+           target="_blank"
+           rel="noopener">GitHub</a>
+        |
+        <a href="https://www.freecodecamp.org/krobin56"
+           target="_blank"
+           rel="noopener">freeCodeCamp</a>
+        |
+        <a href="https://www.codecademy.com/profiles/ruby0192653476"
+           target="_blank"
+           rel="noopener">Codecademy</a>
+        |
+        <a href="https://www.linkedin.com/"
+           target="_blank"
+           rel="noopener">LinkedIn</a>
+    </p>
+
+</footer>
+
+<script src="scripts/introduction-form.js"></script>
+<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+</body>
+</html>
