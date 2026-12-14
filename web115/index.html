@@ -10,95 +10,37 @@
     <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" type="image/png" href="images/t6.png">
 
-    <style>
-        /* M10 logo positioning keeps the logo from moving the heading or navigation. */
-        header {
-            position: relative;
-        }
-
-        header > a {
-            position: absolute;
-            top: 25px;
-            left: 20px;
-        }
-
-        header > a img {
-            display: block;
-            width: 80px;
-            height: auto;
-        }
-    </style>
-
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
-<header>
-    <h1>K Rob's Kickin' Rito | WEB115</h1>
+    <!--
+        This div is used as the location where JavaScript loads the shared header component.
+    -->
+    <div data-include="components/header.html"></div>
 
-    <a href="index.html">
-        <img src="images/t5.png"
-             alt="More Like a Taco logo">
-    </a>
+    <main>
+        <h2>Home</h2>
 
-    <p><em>Built fresh, one page at a time.</em></p>
+        <p>
+            Welcome to my WEB115 course site. This site contains my work for
+            Web Markup and Scripting.
+        </p>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="introduction.html">Introduction</a> |
-        <a href="contract.html">Contract</a> |
-        <a href="about.html">About</a> |
-        <a href="brand.html">Brand</a>
-    </nav>
-</header>
+        <p>
+            You can learn more about me by reading my
+            <a href="introduction.html">Introduction</a>.
+        </p>
+    </main>
 
-<main>
-    <h2>Home</h2>
+    <!--
+        This div is used as the location where JavaScript loads the shared footer component.
+    -->
+    <div data-include="components/footer.html"></div>
 
-    <p>
-        Welcome to my WEB115 course site.
-        This site contains my work for Web Markup and Scripting.
-    </p>
-
-    <p>
-        You can learn more about me by reading my
-        <a href="introduction.html">Introduction</a>.
-    </p>
-</main>
-
-<footer>
-    <p>
-        Site designed by
-        <a href="krobcreativestudio.com/index.html">
-            K Rob Creative Studio
-        </a>
-    </p>
-
-    <p>
-        <a href="https://krobin56.github.io/"
-           target="_blank"
-           rel="noopener">GitHub.io</a>
-        |
-        <a href="https://github.com/krobin56"
-           target="_blank"
-           rel="noopener">GitHub</a>
-        |
-        <a href="https://www.freecodecamp.org/krobin56"
-           target="_blank"
-           rel="noopener">freeCodeCamp</a>
-        |
-        <a href="https://www.codecademy.com/profiles/ruby0192653476"
-           target="_blank"
-           rel="noopener">Codecademy</a>
-        |
-        <a href="https://www.linkedin.com/"
-           target="_blank"
-           rel="noopener">LinkedIn</a>
-    </p>
-</footer>
-
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="scripts/htmlinclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 
 </body>
 
