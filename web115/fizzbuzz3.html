@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>K Rob's Kickin' Rito | WEB115 | Fizz Buzz 3</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" href="images/t6.png">
+
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Fizz Buzz 3</h2>
+
+        <h3 id="greeting">Welcome to More Like a Taco!</h3>
+
+        <form id="fizzbuzz-form">
+            <p>
+                <label for="first-name">First Name:</label>
+                <input
+                    type="text"
+                    id="first-name"
+                    placeholder="Enter your first name"
+                    required>
+            </p>
+
+            <p>
+                <label for="middle-initial">Middle Initial:</label>
+                <input
+                    type="text"
+                    id="middle-initial"
+                    maxlength="1"
+                    placeholder="Optional">
+            </p>
+
+            <p>
+                <label for="last-name">Last Name:</label>
+                <input
+                    type="text"
+                    id="last-name"
+                    placeholder="Enter your last name"
+                    required>
+            </p>
+
+            <button type="submit">Run Fizz Buzz 3</button>
+        </form>
+
+        <div id="output"></div>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/htmlinclude.min.js"></script>
+    <script src="scripts/fizzbuzz3.js"></script>
+
+    <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+
+</body>
+
+</html>
