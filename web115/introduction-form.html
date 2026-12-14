@@ -47,7 +47,7 @@
             cursor: pointer;
         }
 
-        /* These classes arrange the course controls and output. */
+        /* Classes are used to format repeated course rows and button areas. */
         .course-row {
             border: 1px solid #7a2e1d;
             padding: 12px;
@@ -58,6 +58,7 @@
             margin-top: 15px;
         }
 
+        /* IDs identify the sections JavaScript updates with generated content. */
         #introduction-output {
             max-width: 850px;
             margin: 30px auto;
@@ -117,6 +118,10 @@
         introduction.
     </p>
 
+    <!--
+        Classes are used for repeated styling, and IDs are used so labels and
+        JavaScript can identify and work with specific form fields and output areas.
+    -->
     <form id="introduction-form">
 
         <fieldset>
@@ -258,7 +263,11 @@
         <fieldset>
             <legend>Courses</legend>
 
-            <!-- Course rows can be added or removed with JavaScript. -->
+            <!--
+                The course-list ID lets JavaScript add and remove courses.
+                The course-row and course field classes let JavaScript find
+                each repeated course entry.
+            -->
             <section id="course-list">
 
                 <section class="course-row">
@@ -293,6 +302,10 @@
             <button type="button" id="remove-course">Remove Course</button>
         </fieldset>
 
+        <!--
+            The button-row class groups the output controls, and the button IDs
+            allow JavaScript to connect each button to its specific action.
+        -->
         <section class="button-row">
             <button type="submit">Generate Introduction</button>
             <button type="button" id="html-button">HTML</button>
@@ -302,13 +315,15 @@
 
     </form>
 
-    <!-- JavaScript replaces this section with the generated introduction. -->
+    <!--
+        These IDs give JavaScript specific locations for the generated
+        introduction and HTML, JSON, or XML output.
+    -->
     <section id="introduction-output">
         <h3>Generated Introduction</h3>
         <p>Your introduction will appear here after you submit the form.</p>
     </section>
 
-    <!-- This pre element displays HTML, JSON, or XML when requested. -->
     <pre id="code-output"></pre>
 
 </main>
