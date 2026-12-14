@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>K Rob's Kickin' Rito | WEB115 | Home2</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" href="images/t6.png">
+
+    <style>
+        section {
+            display: none;
+        }
+
+        section.active {
+            display: block;
+        }
+    </style>
+
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <main>
+
+        <section id="home" class="active">
+            <h2>Home2</h2>
+
+            <p>
+                Welcome to the one-page version of my WEB115 course site.
+            </p>
+
+            <p>
+                Use the navigation links to view different sections
+                without leaving this page.
+            </p>
+        </section>
+
+        <section id="introduction">
+            <h2>Introduction</h2>
+
+            <h6>K Rob | Kickin' Rito</h6>
+
+            <figure>
+                <img
+                    src="images/t2.png"
+                    alt="Illustrated person beside a yellow coiled cable display">
+
+                <figcaption>K Rob | Kickin' Rito</figcaption>
+            </figure>
+
+            <ul>
+                <li>
+                    <strong>Personal Background:</strong>
+                    Keeping this section private.
+                </li>
+
+                <li>
+                    <strong>Professional Background:</strong>
+                    I am a student.
+                </li>
+
+                <li>
+                    <strong>Academic Background:</strong>
+                    I am studying Information Technology.
+                </li>
+
+                <li>
+                    <strong>Primary Work Computer:</strong>
+                    Windows computer
+                </li>
+
+                <li>
+                    <strong>Primary Work Location:</strong>
+                    Home
+                </li>
+
+                <li>
+                    <strong>Alternate Computer:</strong>
+                    None
+                </li>
+
+                <li>
+                    <strong>Courses I'm Taking:</strong>
+
+                    <ol>
+                        <li>WEB115 - Web Markup and Scripting</li>
+                    </ol>
+                </li>
+
+                <li>
+                    <strong>Something Interesting About Me:</strong>
+                    I enjoy learning new technology.
+                </li>
+            </ul>
+
+            <blockquote>
+                <p>“Keep learning, one page at a time.”</p>
+                <cite>~ K Rob</cite>
+            </blockquote>
+        </section>
+
+        <section id="contract">
+            <h2>Contract</h2>
+
+            <p>
+                I, Kamoni Robinson, agree to follow the requirements and
+                expectations for WEB115 and complete my work according to
+                the course standards.
+            </p>
+        </section>
+
+        <section id="about">
+            <h2>About</h2>
+
+            <p>
+                K Rob's Kickin' Rito is my WEB115 course site. It is used
+                to organize and display my assignments for Web Markup and
+                Scripting.
+            </p>
+
+            <p>
+                The site uses the branding, colors, logo, and design choices
+                created throughout the course.
+            </p>
+        </section>
+
+        <section id="brand">
+            <h2>Brand</h2>
+
+            <figure>
+                <img
+                    src="images/t4.png"
+                    alt="Watercolor illustration of a man holding and licking a large stack of taco shells"
+                    width="250">
+            </figure>
+
+            <h3>More Like a Taco</h3>
+
+            <p>
+                More Like a Taco is my design brand for this course. The idea is to
+                create websites that are simple, useful, colorful, and made to fit
+                the needs of each project.
+            </p>
+
+            <h3>Mission</h3>
+
+            <p>
+                The mission of More Like a Taco is to build clean and practical
+                websites while continuing to improve my web development skills.
+            </p>
+
+            <h3>Tagline</h3>
+
+            <p><em>“Built fresh, one page at a time.”</em></p>
+
+            <h3>Colors</h3>
+
+            <ul>
+                <li>
+                    <strong>Warm Gold - #f4c56a:</strong>
+                    Used for headers and footers.
+                </li>
+
+                <li>
+                    <strong>Dark Red - #7a2e1d:</strong>
+                    Used for headings, links, and accents.
+                </li>
+
+                <li>
+                    <strong>Cream - #fff3d6:</strong>
+                    Used for the page background.
+                </li>
+
+                <li>
+                    <strong>Light Cream - #fff8e8:</strong>
+                    Used for the main content area.
+                </li>
+            </ul>
+
+            <h3>Fonts</h3>
+
+            <ul>
+                <li>
+                    <strong>Georgia:</strong>
+                    Used for headings.
+                </li>
+
+                <li>
+                    <strong>Arial and Helvetica:</strong>
+                    Used for regular page text.
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="scripts/htmlinclude.min.js"></script>
+
+    <script>
+        function showSection(sectionId, pageName) {
+            const sections = document.querySelectorAll("main section");
+
+            sections.forEach(function(section) {
+                section.classList.remove("active");
+            });
+
+            const selectedSection = document.getElementById(sectionId);
+
+            if (selectedSection) {
+                selectedSection.classList.add("active");
+            }
+
+            document.title =
+                "K Rob's Kickin' Rito | WEB115 | " + pageName;
+        }
+    </script>
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+</body>
+
+</html>
