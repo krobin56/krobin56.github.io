@@ -1,45 +1,26 @@
-body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f3f3f3;
-    color: #222;
-}
+const buttons = document.querySelectorAll("nav button");
+const pages = document.querySelectorAll(".page");
 
-header {
-    text-align: center;
-    padding: 2rem;
-    background-color: #333;
-    color: #f7f7f7;
-}
+buttons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        const sectionId = button.dataset.section;
 
-nav {
-    margin-top: 1rem;
-}
+        pages.forEach(function(page) {
+            page.classList.remove("active");
+        });
 
-nav button {
-    padding: 0.75rem 1rem;
-    margin: 0.25rem;
-    border: none;
-    cursor: pointer;
-}
+        const selectedPage = document.getElementById(sectionId);
 
-main {
-    max-width: 900px;
-    margin: 2rem auto;
-    padding: 2rem;
-    background-color: #f7f7f7;
-}
+        if (selectedPage) {
+            selectedPage.classList.add("active");
 
-.page {
-    display: none;
-    min-height: 350px;
-}
+            const pageTitle = selectedPage.querySelector("h2");
 
-.page.active {
-    display: block;
-}
-
-footer {
-    text-align: center;
-    padding: 1rem;
-}
+            if (pageTitle) {
+                document.title =
+                    "K Rob's Kickin' Rito | WEB115 | " +
+                    pageTitle.textContent;
+            }
+        }
+    });
+});
