@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,178 +10,122 @@
     <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" type="image/png" href="images/t6.png">
 
-    <style>
-        /* M10 logo: positioned inside the header without changing the heading layout. */
-        header {
-            position: relative;
-        }
-
-        header > a {
-            position: absolute;
-            top: 25px;
-            left: 20px;
-        }
-
-        header > a img {
-            display: block;
-            width: 80px;
-            height: auto;
-        }
-    </style>
-
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
-<header>
-    <h1>K Rob's Kickin' Rito | WEB115</h1>
+    <!-- This div loads the shared header component. -->
+    <div data-include="components/header.html"></div>
 
-    <a href="index.html">
-        <img src="images/t5.png"
-             alt="More Like a Taco logo">
-    </a>
+    <main>
+        <h2>Brand</h2>
 
-    <p><em>Built fresh, one page at a time.</em></p>
+        <figure>
+            <img
+                src="images/t4.png"
+                alt="Watercolor illustration of a man holding and licking a large stack of taco shells"
+                width="250">
+        </figure>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="introduction.html">Introduction</a> |
-        <a href="contract.html">Contract</a> |
-        <a href="about.html">About</a> |
-        <a href="brand.html">Brand</a>
-    </nav>
-</header>
+        <h3>More Like a Taco</h3>
 
-<main>
-    <h2>Brand</h2>
+        <p>
+            More Like a Taco is my design brand for this course. The idea is to
+            create websites that are simple, useful, colorful, and made to fit
+            the needs of each project.
+        </p>
 
-    <figure>
-        <img src="images/t4.png"
-             alt="Watercolor illustration of a man holding and licking a large stack of taco shells"
-             width="250">
-    </figure>
+        <h3>Mission</h3>
 
-    <h3>More Like a Taco</h3>
+        <p>
+            The mission of More Like a Taco is to build clean and practical
+            websites while continuing to improve my web development skills.
+        </p>
 
-    <p>
-        More Like a Taco is my design brand for this course. The idea is to
-        create websites that are simple, useful, colorful, and made to fit
-        the needs of each project.
-    </p>
+        <h3>Tagline</h3>
 
-    <h3>Mission</h3>
+        <p><em>“Built fresh, one page at a time.”</em></p>
 
-    <p>
-        The mission of More Like a Taco is to build clean and practical
-        websites while continuing to improve my web development skills.
-    </p>
+        <h3>Colors</h3>
 
-    <h3>Tagline</h3>
+        <ul>
+            <li>
+                <strong>Warm Gold - #f4c56a:</strong>
+                Used for headers and footers.
+            </li>
 
-    <p><em>“Built fresh, one page at a time.”</em></p>
+            <li>
+                <strong>Dark Red - #7a2e1d:</strong>
+                Used for headings, links, and accents.
+            </li>
 
-    <h3>Colors</h3>
+            <li>
+                <strong>Cream - #fff3d6:</strong>
+                Used for the page background.
+            </li>
 
-    <ul>
-        <li>
-            <strong>Warm Gold - #f4c56a:</strong>
-            Used for headers and footers.
-        </li>
+            <li>
+                <strong>Light Cream - #fff8e8:</strong>
+                Used for the main content area.
+            </li>
+        </ul>
 
-        <li>
-            <strong>Dark Red - #7a2e1d:</strong>
-            Used for headings, links, and accents.
-        </li>
+        <h3>Fonts</h3>
 
-        <li>
-            <strong>Cream - #fff3d6:</strong>
-            Used for the page background.
-        </li>
+        <ul>
+            <li>
+                <strong>Georgia:</strong>
+                Used for headings.
+            </li>
 
-        <li>
-            <strong>Light Cream - #fff8e8:</strong>
-            Used for the main content area.
-        </li>
-    </ul>
+            <li>
+                <strong>Arial and Helvetica:</strong>
+                Used for regular page text.
+            </li>
+        </ul>
 
-    <h3>Fonts</h3>
+        <h3>Logo</h3>
 
-    <ul>
-        <li>
-            <strong>Georgia:</strong>
-            Used for headings.
-        </li>
+        <figure>
+            <img
+                src="images/t5.png"
+                alt="More Like a Taco logo featuring the MLT brand"
+                width="300">
 
-        <li>
-            <strong>Arial and Helvetica:</strong>
-            Used for regular page text.
-        </li>
-    </ul>
+            <figcaption>
+                More Like a Taco logo used throughout the WEB115 site.
+            </figcaption>
+        </figure>
 
-    <h3>Logo</h3>
+        <h3>Favicon</h3>
 
-    <figure>
-        <img src="images/t5.png"
-             alt="More Like a Taco logo featuring the MLT brand"
-             width="300">
+        <figure>
+            <img
+                src="images/t6.png"
+                alt="MLT favicon for More Like a Taco"
+                width="100">
 
-        <figcaption>
-            More Like a Taco logo used throughout the WEB115 site.
-        </figcaption>
-    </figure>
+            <figcaption>
+                Simplified MLT design used as the site's favicon.
+            </figcaption>
+        </figure>
 
-    <h3>Favicon</h3>
+        <h3>Brand Style</h3>
 
-    <figure>
-        <img src="images/t6.png"
-             alt="MLT favicon for More Like a Taco"
-             width="100">
+        <p>
+            The brand uses warm colors, simple navigation, readable fonts, and
+            consistent page layouts. The goal is to keep the site easy to use
+            while giving it a recognizable look.
+        </p>
+    </main>
 
-        <figcaption>
-            Simplified MLT design used as the site's favicon.
-        </figcaption>
-    </figure>
+    <!-- This div loads the shared footer component. -->
+    <div data-include="components/footer.html"></div>
 
-    <h3>Brand Style</h3>
-
-    <p>
-        The brand uses warm colors, simple navigation, readable fonts, and
-        consistent page layouts. The goal is to keep the site easy to use
-        while giving it a recognizable look.
-    </p>
-</main>
-
-<footer>
-    <p>
-        Page built by
-        <a href="brand.html">More Like a Taco</a>
-    </p>
-
-    <p>
-        <a href="https://krobin56.github.io/"
-           target="_blank"
-           rel="noopener">GitHub.io</a>
-        |
-        <a href="https://github.com/krobin56"
-           target="_blank"
-           rel="noopener">GitHub</a>
-        |
-        <a href="https://www.freecodecamp.org/krobin56"
-           target="_blank"
-           rel="noopener">freeCodeCamp</a>
-        |
-        <a href="https://www.codecademy.com/profiles/ruby0192653476"
-           target="_blank"
-           rel="noopener">Codecademy</a>
-        |
-        <a href="https://www.linkedin.com/"
-           target="_blank"
-           rel="noopener">LinkedIn</a>
-    </p>
-</footer>
-
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="scripts/htmlinclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 
 </body>
+
 </html>
