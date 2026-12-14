@@ -23,11 +23,7 @@ header {
     text-align: center;
     padding: 25px 20px;
     background-color: #f4c75f;
-}
-
-header h1 {
-    font-family: Georgia, serif;
-    margin: 0 0 10px;
+    box-sizing: border-box;
 }
 
 header > a img {
@@ -112,13 +108,11 @@ img {
     height: auto;
 }
 
-/* Keep tables readable on wider assignments. */
 table {
     width: 100%;
     border-collapse: collapse;
 }
 
-/* Responsive layout for smaller screens. */
 @media (max-width: 700px) {
     body {
         width: 95%;
