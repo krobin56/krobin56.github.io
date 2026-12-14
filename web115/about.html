@@ -10,125 +10,33 @@
     <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" type="image/png" href="images/t6.png">
 
-    <style>
-        /* M10 logo positioning keeps the logo from moving the heading or navigation. */
-        header {
-            position: relative;
-        }
-
-        header > a {
-            position: absolute;
-            top: 25px;
-            left: 20px;
-        }
-
-        header > a img {
-            display: block;
-            width: 80px;
-            height: auto;
-        }
-    </style>
-
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
-<header>
-    <h1>K Rob's Kickin' Rito | WEB115</h1>
+    <!-- This div loads the shared header component. -->
+    <div data-include="components/header.html"></div>
 
-    <a href="index.html">
-        <img src="images/t5.png"
-             alt="More Like a Taco logo">
-    </a>
+    <main>
+        <h2>About</h2>
 
-    <p><em>Built fresh, one page at a time.</em></p>
+        <p>
+            K Rob's Kickin' Rito is my WEB115 course site. It is used to organize
+            and display my assignments for Web Markup and Scripting.
+        </p>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="introduction.html">Introduction</a> |
-        <a href="contract.html">Contract</a> |
-        <a href="about.html">About</a> |
-        <a href="brand.html">Brand</a>
-    </nav>
-</header>
+        <p>
+            The site uses the branding, colors, logo, and design choices created
+            throughout the course.
+        </p>
+    </main>
 
-<main>
-    <h2>About</h2>
+    <!-- This div loads the shared footer component. -->
+    <div data-include="components/footer.html"></div>
 
-    <figure>
-        <img src="images/t3.png"
-             alt="Watercolor illustration of a person beside a yellow coiled cable display"
-             width="250">
-    </figure>
-
-    <p>
-        This website was created for my WEB115 Web Markup and Scripting course.
-        It is a place for me to practice HTML, CSS, JavaScript, and other web
-        development skills.
-    </p>
-
-    <p>
-        I use VS Code as a code editor and Emmet to help speed up HTML and CSS
-        coding. I also use the Vicunadator to check my course pages for required
-        elements and formatting.
-    </p>
-
-    <ul>
-        <li>
-            <strong>Personal Site:</strong>
-            My personal GitHub Pages home page.
-        </li>
-
-        <li>
-            <strong>Course Site:</strong>
-            My WEB115 site for course assignments and projects.
-        </li>
-
-        <li>
-            <strong>Design Site:</strong>
-            More Like a Taco, my design brand for this course.
-        </li>
-    </ul>
-
-    <p>
-        As I continue through the course, I will use these sites to practice
-        coding techniques and improve my understanding of web development.
-        You can learn more about me by visiting my
-        <a href="introduction.html">Introduction</a> page.
-    </p>
-</main>
-
-<footer>
-    <p>
-        Page built by
-        <a href="brand.html">More Like a Taco</a>
-    </p>
-
-    <p>
-        <a href="https://krobin56.github.io/"
-           target="_blank"
-           rel="noopener">GitHub.io</a>
-        |
-        <a href="https://github.com/krobin56"
-           target="_blank"
-           rel="noopener">GitHub</a>
-        |
-        <a href="https://www.freecodecamp.org/krobin56"
-           target="_blank"
-           rel="noopener">freeCodeCamp</a>
-        |
-        <a href="https://www.codecademy.com/profiles/ruby0192653476"
-           target="_blank"
-           rel="noopener">Codecademy</a>
-        |
-        <a href="https://www.linkedin.com/"
-           target="_blank"
-           rel="noopener">LinkedIn</a>
-    </p>
-</footer>
-
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="scripts/htmlinclude.min.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 
 </body>
 
